@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			Input in HTML
+		</title>
+	</head>
+	
+	<body>
+		<form>
+			<label for="name">Name</label>
+			<input id="name" value="Mostafa" type="text" disabled placeholder="Enter your name" maxlength="10" minlength="2"/>
+			
+			<br><br>
+			
+			<label for="pass">Password</label>
+			<input id="pass" type="password" required placeholder="Enter your password"/>
+			
+			<br><br>
+			
+			<label for="email">Email</label>
+			<input id="email" type="email" required placeholder="Enter your email"/>
+			
+			<br><br>
+			
+			<label for="age">Age</label>
+			<input id="age" type="number" min="0" max="100"/>
+			
+			<br><br>
+			<h2>Gender</h2>
+			<label for="male">Male</label>
+			<input id="male" type="radio" name="gender" value="male"/>
+			<label for="female">Female</label>
+			<input id="female" type="radio" name="gender" value="female"/>
+			
+			<br><br>
+			<label for="ar">Arabic</label>
+			<input id="ar" type="checkbox" name="lang" value="Arabic"/>
+			
+			<label for="en">English</label>
+			<input id="en" type="checkbox" name="lang" value="English"/>
+			
+			<label for="fr">Frence</label>
+			<input id="fr" type="checkbox" name="lang" value="Frence"/>
+			
+			<br><br>
+			<input list="titles" />
+			<datalist id="titles">
+				<option>Dr.</option>
+				<option>Eng.</option>
+				<option>As.</option>
+			</datalist>
+			
+			<br><br>
+			<label for="sub">Subject</label>
+			<select id="sub" name="subject">
+				<option value="">Select Subject</option>
+				<optgroup label="x">
+					<option value="math">Math</option>
+					<option value="arabic">Arabic</option>
+					<option value="science">Science</option>
+				</optgroup>
+				<optgroup label="y">
+					<option value="math">Math</option>
+					<option value="arabic">Arabic</option>
+					<option value="science">Science</option>
+				</optgroup>
+			</select>
+			
+			<br><br>
+			<textarea cols="40" rows="5"></textarea>
+			
+			<br><br>
+			<input type="color"/>
+			
+			<br><br>
+			<input type="file" multiple/>
+			
+			<br><br>
+			<input type="date"/>
+			<input type="datetime-local"/>
+			
+			<br><br>
+			<input type="range" min="0" max="1000" step="50" value="500"/>
+			
+			<br><br>
+			<input type="url" required/>
+			
+			<br><br>
+			<input type="submit"/>
+			<input type="reset" />
+		</form>
+	</body>
+</html>
