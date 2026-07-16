@@ -1,0 +1,25 @@
+<html>
+
+<head>
+    <script type="text/javascript">
+        var t;
+        // function timedMsg() {
+        //     var t = setTimeout("alert('3 seconds!')", 3000)
+        // }
+
+
+        t = setTimeout(function () {
+            alert("7 seconds!");
+        }, 7000)
+    </script>
+</head>
+
+<body>
+    <form>
+        <input type="button" value="Display timed alertbox!" onClick="clearTimeout(t);">
+    </form>
+    <!-- <p>Click on the button above. An alert box will be
+        displayed after 3 seconds.</p> -->
+</body>
+
+</html>
