@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" placeholder="Enter your name" id="user" />
+    <button onclick="saveToSessionStorage()">Save to Session Storage</button>
+    <button onclick="readFromSessionStorage()">Read from Session Storage</button>
+    <button onclick="clearSessionStorage()">Clear Session Storage</button>
+
+    <script>
+        var user = document.getElementById("user");
+        function saveToSessionStorage() {
+            var userName = user.value;
+            sessionStorage.setItem("user", userName);
+            // sessionStorage.user = userName;
+            // sessionStorage["user"] = userName;
+        }
+
+        function readFromSessionStorage() {
+            var x = sessionStorage.getItem("user");
+            // var x = sessionStorage.user;
+            // var x = sessionStorage["user"];
+            console.log(x);
+        }
+
+        function clearSessionStorage() {
+            // sessionStorage.removeItem("user");
+            sessionStorage.clear();
+        }
+    </script>
+
+</body>
+
+</html>

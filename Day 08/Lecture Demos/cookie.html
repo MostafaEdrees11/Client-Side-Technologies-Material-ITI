@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="text" placeholder="Enter your name" id="user" />
+    <button onclick="createCookie()">Save Cookie</button>
+
+    <button onclick="readCookie()">Read Cookie</button>
+
+    <button onclick="deleteCookie()">Delete Cookie</button>
+
+
+    <script>
+        function createCookie() {
+            var userName = document.getElementById("user").value;
+            // document.cookie = "user=" + userName + ";expires=" + new Date().toGMTString();
+            var d = new Date();
+            d.setDate(d.getDate() + 1);
+            // console.log(d);
+            // document.cookie = `user=${userName};expires=${d.toGMTString()}`;
+            document.cookie = `user=${userName}`;
+        }
+
+        function readCookie() {
+            console.log(document.cookie);
+        }
+
+        function deleteCookie() {
+            var d = new Date();
+            d.setDate(d.getDate() - 1);
+            document.cookie = `user=;expires=${d.toGMTString()}`;
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "John Doe",
+  "age": 30,
+  "email": null,
+  "address": {
+    "street": "123 Main St",
+    "city": "Anytown"
+  },
+  "isAdmin": true
+}

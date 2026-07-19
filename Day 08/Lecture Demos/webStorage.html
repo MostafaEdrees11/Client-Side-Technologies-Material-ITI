@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" placeholder="Enter your name" id="user" />
+    <button onclick="saveToLocalStorage()">Save to Local Storage</button>
+    <button onclick="readFromLocalStorage()">Read from Local Storage</button>
+    <button onclick="clearLocalStorage()">Clear Local Storage</button>
+
+    <script>
+        var user = document.getElementById("user");
+        function saveToLocalStorage() {
+            var userName = user.value;
+            localStorage.setItem("user", userName);
+            // localStorage.user = userName;
+            // localStorage["user"] = userName;
+        }
+
+        function readFromLocalStorage() {
+            var x = localStorage.getItem("user");
+            // var x = localStorage.user;
+            // var x = localStorage["user"];
+            console.log(x);
+        }
+
+        function clearLocalStorage() {
+            // localStorage.removeItem("user");
+            localStorage.clear();
+        }
+    </script>
+
+</body>
+
+</html>
