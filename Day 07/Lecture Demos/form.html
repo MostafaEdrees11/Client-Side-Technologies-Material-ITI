@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <form id="login-form">
+        <label>Username:</label>
+        <input type="text" name="username" placeholder="Enter your username" id="userName">
+        <span id="username-message"></span>
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter your password" id="password">
+        <span id="password-message"></span>
+
+        <br><br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+        <span id="form-message"></span>
+    </form>
+
+    <script>
+        var form = document.getElementById("login-form");
+        var formMessage = document.querySelector("#form-message");
+        var username = document.querySelector("#userName");
+        var usernameMessage = document.querySelector("#username-message");
+        var password = document.querySelector("#password");
+        var passwordMessage = document.querySelector("#password-message");
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+        })
+
+        username.addEventListener('change', function () {
+            console.log(username.value);
+        })
+
+        // function validateUserName() {
+        //     if (username.value.length < 3) {
+        //         usernameMessage.innerHTML = "<b style='color: red;'>Username must be at least 3 characters.</b>";
+        //         return false;
+        //     } else {
+        //         usernameMessage.innerHTML = "";
+        //         return true;
+        //     }
+        // }
+
+        // function validatePassword() {
+        //     if (password.value.length < 8) {
+        //         passwordMessage.innerHTML = "<b style='color: red;'>Password must be at least 8 characters.</b>";
+        //         return false;
+        //     } else {
+        //         passwordMessage.innerHTML = "";
+        //         return true;
+        //     }
+        // }
+
+        // form.addEventListener("submit", function (event) {
+        //     event.preventDefault();
+
+        //     if (validateUserName() && validatePassword()) {
+        //         formMessage.innerHTML = "";
+        //         form.submit();
+        //     } else {
+        //         formMessage.innerHTML = "<b style='color: red;'>Solve the errors first</b>"
+        //     }
+        // })
+
+
+        // var form = document.getElementById("login-form");
+        // // console.log(form);
+        // // console.log(form.elements);
+        // // console.log(form.target);
+
+        // var username = document.querySelector("#userName");
+        // username.addEventListener('focus', function () {
+        //     username.style.backgroundColor = "lightblue";
+        //     username.style.color = "white";
+        //     username.style.border = "2px solid red";
+        // })
+
+        // // username.addEventListener('blur', function () {
+        // //     // username.style.backgroundColor = "";
+        // //     // username.style.color = "";
+        // //     // username.style.border = "";
+        // //     var usernameMessage = document.querySelector("#username-message");
+        // //     if (username.value.length < 3) {
+        // //         username.focus();
+        // //         username.select();
+        // //         usernameMessage.innerHTML = "<b style='color: red;'>Username must be at least 3 characters long.</b>"
+        // //     } else {
+        // //         usernameMessage.innerHTML = "";
+        // //     }
+        // // })
+        // //     console.log(username);
+
+        // // form.addEventListener('submit', function (event) {
+        // //     event.preventDefault();
+        // //     // alert("Form submitted!");
+
+        // //     var username = document.querySelector("#userName");
+        // //     console.log(username);
+
+        // //     // alert("validation done");
+        // //     // form.submit();
+        // // })
+
+        // form.addEventListener('reset', function (event) {
+        //     event.preventDefault();
+        //     alert("Form reset!");
+        // })
+    </script>
+
+</body>
+
+</html>

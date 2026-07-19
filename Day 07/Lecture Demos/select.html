@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <b>Select Menu:</b>
+    <select id="Menu" multiple size="2">
+        <option value="Item 1">This is Item 1</option>
+        <option value="Item 2">This is Item 2</option>
+        <option value="Item 3">This is Item 3</option>
+        <option value="Item 4">This is Item 4</option>
+        <option value="Item 5">This is Item 5</option>
+    </select>
+
+    <input type="button" value="Select" onclick="ShowItems()" />
+    <p align="center">
+        <b>You selected items:</b>
+    <div align="center">
+        <span id="Values"></span>
+    </div>
+    </p>
+
+    <script>
+        function ShowItems() {
+
+            document.getElementById("Values").innerHTML = "";
+            var select = document.getElementById("Menu");
+            for (var i = 0; i < select.length; i++) {
+                if (select.options[i].selected) {
+
+                    // document.getElementById("Values").innerHTML = select.options[i].value + "<br/>";
+                    // document.getElementById("Values").innerHTML = select.options[i].text + "<br/>";
+                    document.getElementById("Values").innerHTML += select.options[i].value + "<br/>";
+                }
+            }
+            // for (i = 0; i < document.getElementById("Menu").length; i++) {
+            //     if (document.getElementById("Menu").options[i].selected == true) {
+            //         document.getElementById("Values").innerHTML +=
+            //             document.getElementById("Menu").options[i].value + "<br/>";
+            //     }
+            // }
+        }
+    </script>
+
+</body>
+
+</html>
